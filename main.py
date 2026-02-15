@@ -43,7 +43,8 @@ if __name__ == "__main__":
     
     #get url and filepath
     url = str(input("Enter Recipe URL: "))
-    dest_base = "!Put your stnadard base URL here!"
+    #Edit dest_base before using
+    dest_base = "!Put your standard base URL here!"
     yes_no = None
     while yes_no == None:
         yes_no = str(input(f"Your current base URL is: {dest_base}.\nKeep this filepath? (Y/N): "))
@@ -106,4 +107,5 @@ if __name__ == "__main__":
         if keywords != None:
             get_listed_tag_data(keywords, file)
         file.write(f"## Notes: ".encode("utf-8"))
+
     file.close()
